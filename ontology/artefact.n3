@@ -1,0 +1,19 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed> a poiesis:CivicStructure ;
+    dct:title "Rural fire brigade shed" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket-stocking-aref> ;
+    poiesis:hasSelfhoodRecord <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#selfhood> ;
+    poiesis:hasAgencyRecord <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#agency> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket_entry_threshold> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket_story_plaque> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket_vehicle_bay> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket_utility_hookup> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/cfs-rfs-rural-fire-shed#socket_planting_aref> ;
+    poiesis:curbMassKg "4800.0"^^xsd:decimal ;
+    poiesis:groundContact "plinth_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .
