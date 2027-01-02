@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 194432,
-    "path": "\\\\?\\C:\\github\\poiesis\\cfs-rfs-rural-fire-shed\\dist\\cfs-rfs-rural-fire-shed.10d",
+    "path": "cfs-rfs-rural-fire-shed/dist/cfs-rfs-rural-fire-shed.10d",
     "sha256": "9bef412bc5c4aa7e61784974309cc8824f028a3527711b128eff3e5ce9e1de15"
   },
   "textures": {
     "asset_key": "outputs/cfs-rfs-rural-fire-shed.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\cfs-rfs-rural-fire-shed\\dist\\cfs-rfs-rural-fire-shed.hmc",
+    "hmc_path": "cfs-rfs-rural-fire-shed/dist/cfs-rfs-rural-fire-shed.hmc",
     "hmc_sha256": "bc4440c4f44a269d783164dc54914bfd49d50d01d92ce8ecbd9d3d4212ef877e",
     "requested": 0,
     "resident": 0
