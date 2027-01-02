@@ -2,22 +2,22 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      9.399999618530273,
+      9.362920761108398,
       5.349999904632568,
-      7.599999904632568
+      7.5712080001831055
     ],
     "bounds_min": [
-      -9.399999618530273,
+      -9.362920761108398,
       0.0,
-      -7.0
+      -6.971207618713379
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 34.426570892333984,
+    "camera_distance": 34.29732131958008,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
       2.674999952316284,
-      0.2999999523162842
+      0.3000001907348633
     ],
     "colors": "canonical-SurfaceReading",
     "field_representation": "QuantizedMesh",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 34.426570892333984,
+    "requested_camera_distance": 34.29732131958008,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 2240,
-    "vertex_count": 1148,
+    "triangle_count": 13440,
+    "vertex_count": 6748,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 47232,
-    "path": "\\/?/<workspace>/poiesis/cfs-rfs-rural-fire-shed/dist/cfs-rfs-rural-fire-shed.10d",
-    "sha256": "a237b45321d88c9fda2da4514b8f0e06e9ba57440a605e3a9626f60dc13d069e"
+    "bytes": 194432,
+    "path": "\\\\?\\C:\\github\\poiesis\\cfs-rfs-rural-fire-shed\\dist\\cfs-rfs-rural-fire-shed.10d",
+    "sha256": "9bef412bc5c4aa7e61784974309cc8824f028a3527711b128eff3e5ce9e1de15"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/cfs-rfs-rural-fire-shed.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\cfs-rfs-rural-fire-shed\\dist\\cfs-rfs-rural-fire-shed.hmc",
+    "hmc_sha256": "bc4440c4f44a269d783164dc54914bfd49d50d01d92ce8ecbd9d3d4212ef877e",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 292253,
-      "camera_distance_applied": 34.426570892333984,
-      "camera_distance_requested": 34.426570892333984,
+      "bytes": 697835,
+      "camera_distance_applied": 34.29732131958008,
+      "camera_distance_requested": 34.29732131958008,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
         2.674999952316284,
-        0.2999999523162842
+        0.3000001907348633
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "0adf7f5102d1b6434e0b7a15cbae27b1946a34a6086ef1155f58cb3922bb6a29",
-      "width": 2048
+      "height": 768,
+      "sha256": "39fc63212e7b82d374af3adf3b41b3e301ecc50273d9cf4538cc7b0685df3b97",
+      "width": 768
     },
     {
-      "bytes": 180027,
-      "camera_distance_applied": 34.426570892333984,
-      "camera_distance_requested": 34.426570892333984,
+      "bytes": 675183,
+      "camera_distance_applied": 34.29732131958008,
+      "camera_distance_requested": 34.29732131958008,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
         2.674999952316284,
-        0.2999999523162842
+        0.3000001907348633
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "d48aa6995c48f4a60d21230e1a9193714fe8856d935e22d00cab7692b6a14466",
-      "width": 2048
+      "height": 768,
+      "sha256": "34557e30a06a8b5a0c99833f0c52367b5b96579e369c66afe1938f6a9c793795",
+      "width": 768
     },
     {
-      "bytes": 207075,
-      "camera_distance_applied": 34.426570892333984,
-      "camera_distance_requested": 34.426570892333984,
+      "bytes": 677975,
+      "camera_distance_applied": 34.29732131958008,
+      "camera_distance_requested": 34.29732131958008,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
         2.674999952316284,
-        0.2999999523162842
+        0.3000001907348633
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "36f8a4133ed1b9761f0247f7ca864c9726c011bcc5ae86eb685ae992efe8d488",
-      "width": 2048
+      "height": 768,
+      "sha256": "69a23dbff83e7988f41d3779ccf94e16ef97e3d4cf3125955ded274eea338d54",
+      "width": 768
     }
   ]
 }
